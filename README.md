@@ -23,7 +23,7 @@ A menu-based Python program to add, search and rank students. I built it to prac
 You need Python 3.
 
 ```bash
-python student_manager.py
+python Applied.py
 ```
 
 ## Example
